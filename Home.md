@@ -23,12 +23,12 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 ## Mobility: 
 ### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian Cycling 
 Strategy 2018-28]（https://dtp.vic.gov.au/search-results#stq=%20journey%20to%20work%20trips%20in%20the%20Melbourne&stp=1）
-### Ryan (Energy , Emissions)
+### Ryan (Energy , Emissions): [nggi-quarterly-update-march-2022.pdf](https://github.com/agrignard/AAVS_UNIT1/files/11996847/nggi-quarterly-update-march-2022.pdf)
 
-## Vegetation: Peng
+## Vegetation: Pong
 The data is collected from:
 https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Precinct.pdf
-https://data.melbourne.vic.gov.au/explore/dataset/trees-with-species-and-dimensions-urban-forest/information/
 # Visual Langage 
 
 #UX/UI
+
