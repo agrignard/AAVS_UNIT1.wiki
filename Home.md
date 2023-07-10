@@ -10,7 +10,16 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 
 ## Landuse
 ### Building: Kang
-### Network : Kang
+
+* The Data is collected from the #Openstreetmap and edited according to #Googlemap
+* The building has the following types: carpark, church, construction, entertainment, mixed, park, public, residential, retail, roof, service, shelter, toilets, university, ventilation_shaf, warehouse, work
+* Three main categories can be created from the building types: living places, work places, dining and entertainment places
+
+### Network: Kang
+
+* The Data is collected from the #Openstreetmap
+* The Network has the following types: Driveway, Footpath, Tramrail
+* Cars will use the Driveway; Pedestrian will use the Footpath; Trams will use the Tramrail; Bicycle can use both Footpath and Driveway
 
 ## Mobility: 
 ### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian Cycling 
