@@ -27,7 +27,7 @@ The Data is collected from the #Openstreetmap and edited according to #Googlemap
 * Cars will use the car_network; Pedestrians will use the pedestrian_network; Trams will use the Tram_network; Bicycle can use both pedestrian_network and car_network
 
 ## Mobility 
-### Ratio of people：
+### Mode of transport proportion：
 In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian_Cycling_Strategy_2018-28.PDF](https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF)
 
 * Melbourne CBD：
