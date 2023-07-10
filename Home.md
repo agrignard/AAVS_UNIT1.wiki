@@ -53,7 +53,7 @@ Tram：2%
 Bus：2%
 other：1%
 
-### Energy & Emissions
+### Energy & Emissions:
 * Website to Energy use per Transport Mode in Melbourne: (https://www.ptua.org.au/myths/energy/)
 [Transport_EnergyUse_MEL.csv](https://github.com/agrignard/AAVS_UNIT1/files/11997779/Transport_EnergyUse_MEL.csv)
 
@@ -61,7 +61,7 @@ other：1%
 
 * PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-update-march-2022.pdf](https://github.com/agrignard/AAVS_UNIT1/files/11996847/nggi-quarterly-update-march-2022.pdf)
 
-## Vegetation:
+## Vegetation
 * The data is collected from:
 * [Central City Urban Forest Precinct Plan 2013-2023](https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Precinct.pdf)
 * [Trees, with species and dimensions (Urban Forest), City of Melbourne Open data ](https://data.melbourne.vic.gov.au/explore/dataset/trees-with-species-and-dimensions-urban-forest/information/)
