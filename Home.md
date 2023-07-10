@@ -1,5 +1,6 @@
 Welcome to the AAVS_UNIT1 wiki!
-
+# Purpose
+## To allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to help them inform their own design decisions
 
 # ABM Description:
 ## Population 
