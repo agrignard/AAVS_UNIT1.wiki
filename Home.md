@@ -23,6 +23,15 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 ## Mobility: 
 ### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian Cycling 
 Strategy 2018-28]（https://dtp.vic.gov.au/search-results#stq=%20journey%20to%20work%20trips%20in%20the%20Melbourne&stp=1）
+
+Private vehicle:72%
+Walking：17%
+Train：5%
+Cycling：2%
+Tram：2%
+Bus：2%
+other：1%
+
 ### Ryan (Energy , Emissions):
 Website to Energy use per Transport Mode in Melbourne: (https://www.ptua.org.au/myths/energy/)
 
@@ -31,7 +40,7 @@ PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-updat
 ## Vegetation: Pong
 * The data is collected from:
 https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Precinct.pdf
-* The attributes of the tree: species, family, genus, useful_life_expectancy,mature_canopy_area, plant_cost
+* The attributes of tree: 
 # Visual Langage 
 
 #UX/UI
