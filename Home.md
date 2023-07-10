@@ -2,9 +2,7 @@ Welcome to the AAVS_UNIT1 Urban Rhythms wiki!
 # CBD Toolkit
 
 ## Project Purpose
-A Toolkit to allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to enable them to learn about an issue and identify approaches for addressing them. 
-
-Developed by members of the AAVS Unit 1 team.
+A Toolkit to allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to enable them to learn about an issue and identify approaches for addressing them.
 
 ## Population 
 ### Demographic of Melbourne CBD: 
@@ -33,7 +31,7 @@ GAMA/MELB CITY/includes/GIS
 
 ## Mobility 
 ### Mode of Transport proportion：
-In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian_Cycling_Strategy_2018-28.PDF](https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF)
+In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian_Cycling_Strategy_2018-28.PDF](https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF). The information has gathered various modes of transport and its proportion.
 
 * Melbourne CBD：
 Private Vehicle：74%
