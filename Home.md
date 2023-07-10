@@ -40,6 +40,13 @@ PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-updat
 https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Precinct.pdf
 https://data.melbourne.vic.gov.au/explore/dataset/trees-with-species-and-dimensions-urban-forest/information/
 * The attributes of tree: species, family, genus, useful_life_expectancy, mature_canopy_area, plant_cost
+* The category of species is divided based on different street type: 
+1.Dominant species large Deciduous Trees for Tram streets
+2.Large evergreen Trees for Medians
+3.Retail Core Feature Trees
+4.Medium Trees for Footpaths in streets with Medians
+5.Medium Trees for Footpaths in small streets and laneways
+6.Large trees for “park” edges and reserves
 # Visual Langage 
 
 
