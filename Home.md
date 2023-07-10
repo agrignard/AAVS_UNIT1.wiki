@@ -31,7 +31,7 @@ PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-updat
 ## Vegetation: Pong
 * The data is collected from:
 https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Precinct.pdf
-* The attributes of tree: 
+* The attributes of the tree: species, family, genus, useful_life_expectancy,mature_canopy_area, plant_cost
 # Visual Langage 
 
 #UX/UI
