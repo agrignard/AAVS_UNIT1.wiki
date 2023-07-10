@@ -77,6 +77,7 @@ To view the statistics used please see:
 4. Medium Trees for Footpaths in streets with Medians
 5. Medium Trees for Footpaths in small streets and laneways
 6. Large trees for “park” edges and reserves
-# Visual Langage 
+
+# Visual Language 
 
 
