@@ -21,8 +21,7 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 * Cars will use the car_network; Pedestrians will use the pedestrian_network; Trams will use the Tram_network; Bicycle can use both pedestrian_network and car_network
 
 ## Mobility: 
-### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian Cycling 
-Strategy 2018-28]（https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF）
+### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian_Cycling_Strategy_2018-28.PDF](https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF)
 
 Private vehicle: 72%
 Walking：17%
@@ -43,6 +42,4 @@ https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Preci
 * The attributes of tree: 
 # Visual Langage 
 
-#UX/UI
 
-[Victorian_Cycling_Strategy_2018-28.PDF](https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF)
