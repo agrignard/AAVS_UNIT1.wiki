@@ -33,7 +33,7 @@ Bus：2%
 other：1%
 
 ### Energy & Emissions (Ryan)
-Website to Energy use per Transport Mode in Melbourne: (https://www.ptua.org.au/myths/energy/)
+* Website to Energy use per Transport Mode in Melbourne: (https://www.ptua.org.au/myths/energy/)
 
 LIFE-CYCLE EFFICIENCY OF TRANSPORT MODES (TRANSPORT MODE | ENERGY COMPONENT | ENERGY USE MJ/PKM)
 
@@ -46,7 +46,7 @@ Tram | Operating | 0.15 | 0.6, Manufacture | 0.02 | 0.17, Total | 0.17 | 0.8
 M/cycle | Operating | 1.6 | 2.3, Manufacture | 0.2 | 0.5, Total | 1.8 | 2.8
 Bicycle | Operating | 0 | 0, Manufacture | 0.08 | 0.08, Total | 0.08 | 0.08
 
-PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-update-march-2022.pdf](https://github.com/agrignard/AAVS_UNIT1/files/11996847/nggi-quarterly-update-march-2022.pdf)
+* PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-update-march-2022.pdf](https://github.com/agrignard/AAVS_UNIT1/files/11996847/nggi-quarterly-update-march-2022.pdf)
 
 ## Vegetation: Peng
 * The data is collected from:
