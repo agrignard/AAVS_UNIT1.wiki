@@ -8,6 +8,8 @@ A Toolkit to allow people to use our simulation and data collected to analyse th
 ### Demographic of Melbourne CBD: 
 In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from [Australian Bureau of Statistics](https://abs.gov.au/census/find-census-data/quickstats/2021/POA3000) The information has gathered various demography from gender, age, Country of origin, and Indigenous status...
 
+In this section, the demographic of Melbourne is extracted and compiled based on
+
 ### Pedestrian Behaviour: 
 This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automated [ Pedestrian Counting System](https://www.pedestrian.melbourne.vic.gov.au/#date=17-11-2022&sensor=Swa31T&time=11) to better understand pedestrian activity within the municipality. The information can be used to examine how people use different city locations at different times of day to better inform decision-making and plan for the future.
 
