@@ -5,10 +5,11 @@ A Toolkit to allow people to use our simulation and data collected to analyse th
 Data Required:
 1. Hoddle Grid
 
-# ABM Description:
+
 ## Population 
 ### Demographic of Melbourne CBD: 
 In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from [Australian Bureau of Statistics](https://abs.gov.au/census/find-census-data/quickstats/2021/POA3000) The information has gathered various demography from gender, age, Country of origin, and Indigenous status...
+
 ### Pedestrian Behaviour: 
 This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automated [ Pedestrian Counting System](https://www.pedestrian.melbourne.vic.gov.au/#date=17-11-2022&sensor=Swa31T&time=11) to better understand pedestrian activity within the municipality. The information can be used to examine how people use different city locations at different times of day to better inform decision-making and plan for the future.
 
@@ -16,12 +17,12 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 
 ## Landuse
 The Data is collected from the #Openstreetmap and edited according to #Googlemap to fill the missing and incorrect information
-### Building: Kang
+### Building:
 
 * The building has the following types: carpark, church, construction, entertainment, mixed, park, public, residential, retail, roof, service, shelter, toilets, university, ventilation_shaf, warehouse, work
 * Three main categories can be created from the building types: living places, work places, dining and entertainment places
 
-### Network: Kang
+### Network: 
 
 * The Network has the following types: car_network, pedestrian_network, Tram_network
 * Cars will use the car_network; Pedestrians will use the pedestrian_network; Trams will use the Tram_network; Bicycle can use both pedestrian_network and car_network
