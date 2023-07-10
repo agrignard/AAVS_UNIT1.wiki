@@ -19,6 +19,10 @@ Constraints:
 2. Energy required to power the network
 3. Greenery (percentage)
 
+Layout:
+1. Click Map
+2. Number slider for parameters
+
 ## Population 
 ### Demographic of Melbourne CBD: 
 In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from [Australian Bureau of Statistics](https://abs.gov.au/census/find-census-data/quickstats/2021/POA3000) The information has gathered various demography from gender, age, Country of origin, and Indigenous status...
