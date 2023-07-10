@@ -13,7 +13,7 @@ In this section, the demographic of the City of Melbourne is extracted and compi
 ### Pedestrian Behaviour: 
 This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automated [ Pedestrian Counting System](https://www.pedestrian.melbourne.vic.gov.au/#date=17-11-2022&sensor=Swa31T&time=11) to better understand pedestrian activity within the municipality. The information can be used to examine how people use different city locations at different times of day to better inform decision-making and plan for the future.
 
-### Externbal CBD people
+### External CBD Human Flow
 
 ## Landuse
 The Data is collected from the #Openstreetmap and edited according to #Googlemap to fill the missing and incorrect information
