@@ -24,7 +24,7 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 ### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian Cycling 
 Strategy 2018-28]（https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF）
 
-Private vehicle:72%
+Private vehicle: 72%
 Walking：17%
 Train：5%
 Cycling：2%
