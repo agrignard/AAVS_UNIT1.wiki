@@ -17,7 +17,8 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 This data represents a tentative value of concentrated outside people who are not residents of CBD. The categories are jobholder, tourists, etc.
 
 ## Land Use
-The Data is collected from the #Openstreetmap and edited according to #Googlemap to fill the missing and incorrect information
+The following data is collected from the #Openstreetmap and edited according to #Googlemap to fill in the missing and incorrect information:
+GAMA/MELB CITY/includes/GIS
 ### Building:
 
 * The building has the following types: carpark, church, construction, entertainment, mixed, park, public, residential, retail, roof, service, shelter, toilets, university, ventilation_shaf, warehouse, work
