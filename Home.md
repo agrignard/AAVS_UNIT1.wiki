@@ -14,7 +14,7 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 ### External CBD Human Flow:
 This data represents a tentative value of concentrated outside people who are not residents of CBD. The categories are jobholder, tourists, etc.
 
-## Landuse
+## Land Use
 The Data is collected from the #Openstreetmap and edited according to #Googlemap to fill the missing and incorrect information
 ### Building:
 
