@@ -53,19 +53,33 @@ other：1%
 
 LIFE-CYCLE EFFICIENCY OF TRANSPORT MODES (TRANSPORT MODE | ENERGY COMPONENT | ENERGY USE MJ/PKM)
 
-Car (internal combustion) | Operating | 2.5 | 3.4, Manufacture | 0.5 | 1.0, Total | 3.0 | 4.4
-Car (electric) | Operating | 0.5 | 0.7, Manufacture | 0.7 | 1.3, Total | 1.2 | 2.0
-Train (metro)| Operating | 0.04 | 0.18, Manufacture | 0.004 | 0.01, Total |0.05 | 0.2
-Bus (internal combustion) | Operating | 0.28 | 1.1, Manufacture | 0.03 | 0.3, Total | 0.3 | 1.4
-Bus (electric) | Operating | 0.06 | 0.25, Manufacture | 0.04 | 0.4, Total | 0.1 | 0.7
-Tram | Operating | 0.15 | 0.6, Manufacture | 0.02 | 0.17, Total | 0.17 | 0.8
-M/cycle | Operating | 1.6 | 2.3, Manufacture | 0.2 | 0.5, Total | 1.8 | 2.8
-Bicycle | Operating | 0 | 0, Manufacture | 0.08 | 0.08, Total | 0.08 | 0.08
+| Transport Mode  | Energy Component | Energy Use (MJ/PKM) (low & high) |
+| ------------- | ------------- | ------------- |
+| Car (internal combustion)  | Operating  | 2.5 - 3.4 |
+| Car (internal combustion)  | Manufacture | 0.5 - 1.0 |
+| Car (internal combustion)  | Total | 3.0 - 4.4 |
+| Car (electric)  | Operating  | 0.5 - 0.7 |
+| Car (electric)  | Manufacture | 0.7 - 1.3 |
+| Car (electric)  | Total | 1.2 - 2.0 |
+| Train (Melbourne Metro)  | Operating  | 0.04 - 0.18 |
+| Train (Melbourne Metro)  | Manufacture | 0.004 - 0.01 |
+| Train (Melbourne Metro)  | Total | 0.05 - 0.2 |
+| Bus (internal combustion)  | Operating  | 0.28 - 1.1 |
+| Bus (internal combustion)  | Manufacture | 0.03 - 0.3 |
+| Bus (internal combustion)  | Total | 0.3 - 1.4 |
+| Bus (electric)  | Operating  | 0.06 - 0.25 |
+| Bus (electric)  | Manufacture | 0.04 - 0.4 |
+| Bus (electric)  | Total | 0.1 - 0.7 |
+| Tram | Operating  | 0.15 - 0.6 |
+| Tram | Manufacture | 0.02 - 0.17 |
+| Tram | Total | 0.17 - 0.8 |
+| Motorcycle | Operating  | 1.6 - 2.3 |
+| Motorcycle| Manufacture | 0.2 - 0.5 |
+| Motorcycle| Total | 1.8 - 2.8 |
+| Bicycle| Operating  | 0 - 0 |
+| Bicycle | Manufacture | 0.08 - 0.08 |
+| Bicycle| Total | 0.08 - 0.08 |
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 * PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-update-march-2022.pdf](https://github.com/agrignard/AAVS_UNIT1/files/11996847/nggi-quarterly-update-march-2022.pdf)
 
