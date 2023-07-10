@@ -4,25 +4,6 @@ Welcome to the AAVS_UNIT1 Urban Rhytms wiki!
 ## Project Purpose
 A Toolkit to allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to help them inform their own design decisions
 
-Variables:
-1. Road Network (car, pedestrian, tram, bike, etc.)
-2. Tree arrangement and placement
-
-Items to Measure:
-1. Population Number
-2. Age Group
-3. Nationality
-4. Pollution
-
-Constraints:
-1. Budget (monetary value)
-2. Energy required to power the network
-3. Greenery (percentage)
-
-Layout:
-1. Click Map
-2. Number slider for parameters
-
 ## Population 
 ### Demographic of Melbourne CBD: 
 In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from [Australian Bureau of Statistics](https://abs.gov.au/census/find-census-data/quickstats/2021/POA3000) The information has gathered various demography from gender, age, Country of origin, and Indigenous status...
@@ -110,15 +91,16 @@ LIFE-CYCLE EFFICIENCY OF TRANSPORT MODES (TRANSPORT MODE | ENERGY COMPONENT | EN
 
 ## Vegetation:
 * The data is collected from:
-[Central City Urban Forest Precinct Plan 2013-2023](https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Precinct.pdf)
-[Trees, with species and dimensions (Urban Forest), City of Melbourne Open data ](https://data.melbourne.vic.gov.au/explore/dataset/trees-with-species-and-dimensions-urban-forest/information/)
-* The attributes of a tree: species, family, genus, useful_life_expectancy, mature_canopy_area, plant_cost
+https://www.melbourne.vic.gov.au/SiteCollectionDocuments/UFPP_Central_City_Precinct.pdf
+https://data.melbourne.vic.gov.au/explore/dataset/trees-with-species-and-dimensions-urban-forest/information/
+* The attributes of tree: species, family, genus, useful_life_expectancy, mature_canopy_area, plant_cost
 * The category of species is divided based on different street types: 
-1. Dominant species of large Deciduous Trees for Tram streets
+1. Dominant species large Deciduous Trees for Tram streets
 2. Large evergreen Trees for Medians
 3. Retail Core Feature Trees
 4. Medium Trees for Footpaths in streets with Medians
 5. Medium Trees for Footpaths in small streets and laneways
 6. Large trees for “park” edges and reserves
 # Visual Langage 
+
 
