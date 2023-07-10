@@ -39,7 +39,7 @@ LIFE-CYCLE EFFICIENCY OF TRANSPORT MODES (TRANSPORT MODE | ENERGY COMPONENT | EN
 
 Car (internal combustion) | Operating | 2.5 | 3.4, Manufacture | 0.5 | 1.0, Total | 3.0 | 4.4
 Car (electric) | Operating | 0.5 | 0.7, Manufacture | 0.7 | 1.3, Total | 1.2 | 2.0
-Train | Operating | 0.04 | 0.18, Manufacture | 0.004 | 0.01, Total |0.05 | 0.2
+Train (metro)| Operating | 0.04 | 0.18, Manufacture | 0.004 | 0.01, Total |0.05 | 0.2
 Bus (internal combustion) | Operating | 0.28 | 1.1, Manufacture | 0.03 | 0.3, Total | 0.3 | 1.4
 Bus (electric) | Operating | 0.06 | 0.25, Manufacture | 0.04 | 0.4, Total | 0.1 | 0.7
 Tram | Operating | 0.15 | 0.6, Manufacture | 0.02 | 0.17, Total | 0.17 | 0.8
