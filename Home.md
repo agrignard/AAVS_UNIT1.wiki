@@ -2,7 +2,9 @@ Welcome to the AAVS_UNIT1 Urban Rhythms wiki!
 # CBD Toolkit
 
 ## Project Purpose
-A Toolkit to allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to enable them to learn about an issue and identify approaches for addressing them.
+A Toolkit to allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to enable them to learn about an issue and identify approaches for addressing them. 
+
+Developed by members of the AAVS Unit 1 team.
 
 ## Population 
 ### Demographic of Melbourne CBD: 
