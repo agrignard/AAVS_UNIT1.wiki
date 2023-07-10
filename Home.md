@@ -55,35 +55,7 @@ other：1%
 
 ### Energy & Emissions
 * Website to Energy use per Transport Mode in Melbourne: (https://www.ptua.org.au/myths/energy/)
-
-LIFE-CYCLE EFFICIENCY OF TRANSPORT MODES (TRANSPORT MODE | ENERGY COMPONENT | ENERGY USE MJ/PKM)
-
-| Transport Mode  | Energy Component | Energy Use (MJ/PKM) (low & high) |
-| ------------- | ------------- | ------------- |
-| Car (internal combustion)  | Operating  | 2.5 - 3.4 |
-| Car (internal combustion)  | Manufacture | 0.5 - 1.0 |
-| Car (internal combustion)  | Total | 3.0 - 4.4 |
-| Car (electric)  | Operating  | 0.5 - 0.7 |
-| Car (electric)  | Manufacture | 0.7 - 1.3 |
-| Car (electric)  | Total | 1.2 - 2.0 |
-| Train (Melbourne Metro)  | Operating  | 0.04 - 0.18 |
-| Train (Melbourne Metro)  | Manufacture | 0.004 - 0.01 |
-| Train (Melbourne Metro)  | Total | 0.05 - 0.2 |
-| Bus (internal combustion)  | Operating  | 0.28 - 1.1 |
-| Bus (internal combustion)  | Manufacture | 0.03 - 0.3 |
-| Bus (internal combustion)  | Total | 0.3 - 1.4 |
-| Bus (electric)  | Operating  | 0.06 - 0.25 |
-| Bus (electric)  | Manufacture | 0.04 - 0.4 |
-| Bus (electric)  | Total | 0.1 - 0.7 |
-| Tram | Operating  | 0.15 - 0.6 |
-| Tram | Manufacture | 0.02 - 0.17 |
-| Tram | Total | 0.17 - 0.8 |
-| Motorcycle | Operating  | 1.6 - 2.3 |
-| Motorcycle| Manufacture | 0.2 - 0.5 |
-| Motorcycle| Total | 1.8 - 2.8 |
-| Bicycle| Operating  | 0 - 0 |
-| Bicycle | Manufacture | 0.08 - 0.08 |
-| Bicycle| Total | 0.08 - 0.08 |
+[Transport_EnergyUse_MEL.csv](https://github.com/agrignard/AAVS_UNIT1/files/11997779/Transport_EnergyUse_MEL.csv)
 
 * PDF of carbon dioxide emissions for each car type https://www.ntc.gov.au/sites/default/files/assets/files/Carbon-dioxide-emissions-intensity-for-new-Australian-light-vehicles-2019.pdf
 
