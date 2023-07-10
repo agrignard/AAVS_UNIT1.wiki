@@ -4,8 +4,7 @@ Welcome to the AAVS_UNIT1 wiki!
 
 # ABM Description:
 ## Population 
-### Demography: 
-In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from [Australian Bureau of Statistics](https://abs.gov.au/census/find-census-data/quickstats/2021/POA3000) The information has gathered various demography from gender, age, Country of origin, and Indigenous status... (Han/Tat)(Han/Tat) 
+### Demography: In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from [Australian Bureau of Statistics](https://abs.gov.au/census/find-census-data/quickstats/2021/POA3000) The information has gathered various demography from gender, age, Country of origin, and Indigenous status... (Han/Tat)(Han/Tat) 
 ### Pedestrian Behaviour: 
 This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automated [ Pedestrian Counting System](https://www.pedestrian.melbourne.vic.gov.au/#date=17-11-2022&sensor=Swa31T&time=11) to better understand pedestrian activity within the municipality. The information can be used to examine how people use different city locations at different times of day to better inform decision-making and plan for the future. (Dristi)
 
@@ -24,7 +23,7 @@ The Data is collected from the #Openstreetmap and edited according to #Googlemap
 * Cars will use the car_network; Pedestrians will use the pedestrian_network; Trams will use the Tram_network; Bicycle can use both pedestrian_network and car_network
 
 ## Mobility: 
-### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian_Cycling_Strategy_2018-28.PDF](https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF)
+### Ratio of people：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian_Cycling_Strategy_2018-28.PDF](https://github.com/agrignard/AAVS_UNIT1/files/11996877/Victorian_Cycling_Strategy_2018-28.PDF)
 
 
 * Melbourne CBD：
