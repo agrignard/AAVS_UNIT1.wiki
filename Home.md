@@ -44,7 +44,7 @@ Private Vehicle：89%
 Public Transport：2%
 Walking：5%
 Cycling：1%
-other：2%
+other：3%
 
 * Combined：
 Private vehicle: 72%
