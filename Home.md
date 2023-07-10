@@ -1,9 +1,9 @@
 Welcome to the AAVS_UNIT1 wiki!
 
 
-# ABM Description: In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from Australian Bureau of Statistic 
+# ABM Description:
 ## Population 
-### Demography: Han/Tat 
+### Demography: In this section, the demographic of the City of Melbourne is extracted and compiled based on the 2021 Census from Australian Bureau of Statistic (Han/Tat) 
 ### Pedestrian Behaviour: Dristi
 
 
