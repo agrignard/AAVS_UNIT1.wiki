@@ -46,7 +46,7 @@ In this section, the mode of transport proportion of Melbourne is extracted and 
 Private Vehicle：74%
 Public Transport：18%
 Walking：4%
-Cycling：3%
+Cycling：2%
 other：3%
 
 * Regional：
