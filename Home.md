@@ -20,7 +20,8 @@ This data represents a tentative value of concentrated outside people who are no
 
 ## Land Use
 The following data is collected from the #Openstreetmap and edited according to #Googlemap to fill in the missing and incorrect information:
-GAMA/MELB CITY/includes/GIS
+[Land Use GIS Data](https://github.com/agrignard/AAVS_UNIT1/tree/main/GAMA/MELB%20CITY/includes/GIS)
+
 ### Building:
 
 * The building has the following types: carpark, church, construction, entertainment, mixed, park, public, residential, retail, roof, service, shelter, toilets, university, ventilation_shaf, warehouse, work
