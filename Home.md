@@ -8,7 +8,7 @@ Welcome to the AAVS_UNIT1 wiki!
 This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automated [ Pedestrian Counting System](https://www.pedestrian.melbourne.vic.gov.au/#date=17-11-2022&sensor=Swa31T&time=11) to better understand pedestrian activity within the municipality. The information can be used to examine how people use different city locations at different times of day to better inform decision-making and plan for the future. (Dristi)
 
 ## Landuse
-The Data is collected from the #Openstreetmap and edited according to #Googlemap
+The Data is collected from the #Openstreetmap and edited according to #Googlemap to fill the missing and incorrect information
 ### Building: Kang
 
 * The building has the following types: carpark, church, construction, entertainment, mixed, park, public, residential, retail, roof, service, shelter, toilets, university, ventilation_shaf, warehouse, work
