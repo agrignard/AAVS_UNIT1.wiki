@@ -34,7 +34,7 @@ The Data is collected from the #Openstreetmap and edited according to #Googlemap
 Private Vehicle：74%
 Public Transport：18%
 Walking：4%
-Cycling：3%
+Cycling：2%
 other：3%
 
 * Regional：
