@@ -17,8 +17,8 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 ### Network: Kang
 
 * The Data is collected from the #Openstreetmap
-* The Network has the following types: Driveway, Footpath, Tramrail
-* Cars will use the Driveway; Pedestrian will use the Footpath; Trams will use the Tramrail; Bicycle can use both Footpath and Driveway
+* The Network has the following types: car_network, pedestrian_network, Tram_network
+* Cars will use the car_network; Pedestrians will use the pedestrian_network; Trams will use the Tram_network; Bicycle can use both pedestrian_network and car_network
 
 ## Mobility: 
 ### Yang (Ratio of people)：In this section, the mode of transport proportion of Melbourne is extracted and compiled based on [Victorian Cycling 
