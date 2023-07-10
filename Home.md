@@ -32,7 +32,7 @@ Tram：2%
 Bus：2%
 other：1%
 
-### Ryan (Energy , Emissions):
+### Energy & Emissions (Ryan)
 Website to Energy use per Transport Mode in Melbourne: (https://www.ptua.org.au/myths/energy/)
 
 LIFE-CYCLE EFFICIENCY OF TRANSPORT MODES (TRANSPORT MODE | ENERGY COMPONENT | ENERGY USE MJ/PKM)
