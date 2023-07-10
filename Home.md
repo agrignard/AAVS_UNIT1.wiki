@@ -1,4 +1,4 @@
-Welcome to the AAVS_UNIT1 Urban Rhytms wiki!
+Welcome to the AAVS_UNIT1 Urban Rhythms wiki!
 # CBD Toolkit
 
 ## Project Purpose
