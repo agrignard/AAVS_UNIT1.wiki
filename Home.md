@@ -2,8 +2,20 @@ Welcome to the AAVS_UNIT1 wiki!
 # Project Purpose
 A Toolkit to allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to help them inform their own design decisions
 
-Data Required:
-1. Hoddle Grid
+Variables:
+1. Road Network (car, pedestrian, tram, bike, etc..)
+2. Tree Arrangement and Placement
+
+Things to Measure:
+1. Population Number
+2. Age Group
+3. Nationality
+4. Pollution
+
+Constraints:
+1. Budget (monetary)
+2. Energy required to power the network
+3. Greenery (percentage)
 
 # ABM Description:
 ## Population 
