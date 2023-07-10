@@ -80,7 +80,7 @@ LIFE-CYCLE EFFICIENCY OF TRANSPORT MODES (TRANSPORT MODE | ENERGY COMPONENT | EN
 | Bicycle | Manufacture | 0.08 - 0.08 |
 | Bicycle| Total | 0.08 - 0.08 |
 
-* PDF of carbon dioxide emissions for each car type [https://www.ntc.gov.au/sites/default/files/assets/files/Carbon-dioxide-emissions-intensity-for-new-Australian-light-vehicles-2019.pdf]
+* PDF of carbon dioxide emissions for each car type https://www.ntc.gov.au/sites/default/files/assets/files/Carbon-dioxide-emissions-intensity-for-new-Australian-light-vehicles-2019.pdf
 
 * PDF of greenhouse gas emissions by sector (incl transport) [nggi-quarterly-update-march-2022.pdf](https://github.com/agrignard/AAVS_UNIT1/files/11996847/nggi-quarterly-update-march-2022.pdf)
 
