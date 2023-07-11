@@ -15,7 +15,7 @@ In this section, the demographic of Melbourne is extracted and compiled on
 ### Pedestrian Behaviour: 
 This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automated [ Pedestrian Counting System](https://www.pedestrian.melbourne.vic.gov.au/#date=17-11-2022&sensor=Swa31T&time=11) to better understand pedestrian activity within the municipality. The information can be used to examine how people use different city locations at different times of day to better inform decision-making and plan for the future.
 
-### WHAT IS THE DAILY POPULATION OF MELBOURNE CBD?:
+### Daily Population Melbourne CBD:
 The daily population is an indicator of the number of people visiting or present in our city on an average weekday and on an average weekend day. It is also an indicator of activity and growth. Link: https://www.melbourne.vic.gov.au/SiteCollectionDocuments/daily-population-estimates-summary-infographic-2019.pdf
 * Weekdays：
 Total Population：413,200
