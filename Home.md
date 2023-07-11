@@ -18,6 +18,11 @@ This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automate
 ### External CBD Human Flow:
 This data represents a tentative value of concentrated outside people who are not residents of CBD. The categories are jobholder, tourists, etc.
 
+## Heat Map:
+Image of temperature differences between different surfaces in the municipality
+https://data.melbourne.vic.gov.au/explore/dataset/thermal-image-2012/information/
+
+
 ## Land Use
 The following data is collected from the #Openstreetmap and edited according to #Googlemap to fill in the missing and incorrect information:
 [Land Use GIS Data](https://github.com/agrignard/AAVS_UNIT1/tree/main/GAMA/MELB%20CITY/includes/GIS)
