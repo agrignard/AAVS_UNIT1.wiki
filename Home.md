@@ -111,6 +111,9 @@ UI：https://docs.google.com/presentation/d/115XFUAnMqBspQIL4HLZvc1k7iZrXndn_ob5
 * tram: (15,135,82)
 * background: (251,227,190)
 
-
-
-
+groups of people:
+* (237,179,140)
+* (217,145,93)
+* (161,106,69)
+* (112,76,50)
+* (13,13,7)
