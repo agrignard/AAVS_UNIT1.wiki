@@ -101,6 +101,8 @@ tram: (15,135,82)
 
 background: (251,227,190)
 
+road：（226,226,226）
+
 groups of people:
 (237,179,140)
 
