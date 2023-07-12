@@ -1,5 +1,5 @@
 Welcome to the AAVS_UNIT1 Urban Rhythms wiki!
-# CBD Toolkit V.1.0
+# CBD Toolkit
 
 ## Project Info & Purpose
 A Toolkit to allow people to use our simulation and data collected to analyse the Melbourne CBD to help members of the public and/or designers to enable them to learn about an issue and identify approaches for addressing them.
@@ -15,22 +15,8 @@ In this section, the demographic of Melbourne is extracted and compiled on
 ### Pedestrian Behaviour: 
 This data is about Pedestrian Sensor Visualisation in Melbourne CBD, an automated [ Pedestrian Counting System](https://www.pedestrian.melbourne.vic.gov.au/#date=17-11-2022&sensor=Swa31T&time=11) to better understand pedestrian activity within the municipality. The information can be used to examine how people use different city locations at different times of day to better inform decision-making and plan for the future.
 
-### Daily Population Melbourne CBD:
-The daily population is an indicator of the number of people visiting or present in our city on an average weekday and on an average weekend day. It is also an indicator of activity and growth. Link: https://www.melbourne.vic.gov.au/SiteCollectionDocuments/daily-population-estimates-summary-infographic-2019.pdf
-* Weekdays：
-Total Population：413,200
-Residents：46,747
-Outsider：366,453
-
-* Weekends：
-Total Population：276,800
-Residents：46,747
-Outsider：230,053
-
-## Heat Map:
-Image of temperature differences between different surfaces in the municipality
-https://data.melbourne.vic.gov.au/explore/dataset/thermal-image-2012/information/
-
+### External CBD Human Flow:
+This data represents a tentative value of concentrated outside people who are not residents of CBD. The categories are jobholder, tourists, etc.
 
 ## Land Use
 The following data is collected from the #Openstreetmap and edited according to #Googlemap to fill in the missing and incorrect information:
@@ -99,21 +85,6 @@ To view the statistics used please see:
 5. Medium Trees for Footpaths in small streets and laneways
 6. Large trees for “park” edges and reserves
 
-## Community/User Engagement
-Public User Values Survey: https://x4oo6rygrrg.typeform.com/to/Yl7Lng0S
+## Visual Language 
 
-## Visual Language
-UI：https://docs.google.com/presentation/d/115XFUAnMqBspQIL4HLZvc1k7iZrXndn_ob5b-XhoZEw/edit#slide=id.g258b0ae037c_1_1 
-* UI color: (236,102,44)
-* UI color&people: (13,13,7)
-* car: (231, 44, 17)
-* bike: (22,121,171)
-* tram: (15,135,82)
-* background: (251,227,190)
 
-groups of people:
-* (237,179,140)
-* (217,145,93)
-* (161,106,69)
-* (112,76,50)
-* (13,13,7)
