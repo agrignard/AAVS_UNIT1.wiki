@@ -92,7 +92,7 @@ UI：https://docs.google.com/presentation/d/115XFUAnMqBspQIL4HLZvc1k7iZrXndn_ob5
 UI color: (236,102,44)
 
 UI color&people: (13,13,7)
-
+Building: (165, 165, 165)
 car: (231, 44, 17)
 
 bike: (22,121,171)
