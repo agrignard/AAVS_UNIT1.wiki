@@ -90,17 +90,26 @@ To view the statistics used please see:
 UI：https://docs.google.com/presentation/d/115XFUAnMqBspQIL4HLZvc1k7iZrXndn_ob5b-XhoZEw/edit#slide=id.g258b0ae037c_1_1
 
 UI color: (236,102,44)
-UI color&people: (13,13,7)
-car: (231, 44, 17)
-bike: (22,121,171)
-tram: (15,135,82)
-background: (251,227,190)
-groups of people:
 
+UI color&people: (13,13,7)
+
+car: (231, 44, 17)
+
+bike: (22,121,171)
+
+tram: (15,135,82)
+
+background: (251,227,190)
+
+groups of people:
 (237,179,140)
+
 (217,145,93)
+
 (161,106,69)
+
 (112,76,50)
+
 (13,13,7)
 
 
