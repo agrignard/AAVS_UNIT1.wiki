@@ -93,15 +93,15 @@ UI color: (236,102,44)
 
 UI color&people: (13,13,7)
 
-Building: (165, 165, 165)
+Building: (102, 102, 102)
 
-car: (231, 44, 17)
+car: (244, 40, 41)
 
-bike: (22,121,171)
+bike: (217,111,248)
 
-tram: (15,135,82)
+tram: (30,233,182)
 
-background: (251,227,190)
+background: (0,0,0)
 
 road：（226,226,226）
 
